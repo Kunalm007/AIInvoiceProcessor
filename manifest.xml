@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest projecttype="ADVANCED">
+    <name>AI Invoice Processor</name>
+    <id>customscript_ai_invoice_processor</id>
+    <version>1.0.0.0</version>
+    <description>AI-powered invoice processing using LLM for automatic vendor bill creation</description>
+    <availability>PUBLIC</availability>
+    <tabs>
+        <tab label="AI Processors" key="custtab_ai_processor"/>
+    </tabs>
+    <dependencies>
+    </dependencies>
+    <assets>
+        <file path="src/InvoiceProcessorRestlet.js"/>
+        <file path="src/InvoiceProcessorSuitelet.js"/>
+        <file path="src/llm_service.js"/>
+        <file path="src/invoice_parser.js"/>
+    </assets>
+    <customobjects>
+        <customscript scriptid="customscript_ai_invoice_processor_restlet" label="AI Invoice Processor RESTlet" scriptfile="src/InvoiceProcessorRestlet.js" scripttype="RESTLET"/>
+        <customscript scriptid="customscript_ai_invoice_processor_suitelet" label="AI Invoice Processor Suitelet" scriptfile="src/InvoiceProcessorSuitelet.js" scripttype="SUITELET"/>
+        <customscript scriptid="customscript_llm_config" label="LLM Configuration Script" scriptfile="src/llm_service.js" scripttype="CLIENT"/>
+    </customobjects>
+    <configurations>
+        <configuration>
+            <recordtype>VENDOR_BILL</recordtype>
+            <pageyes>TRUE</pageyes>
+        </configuration>
+    </configurations>
+</manifest>
