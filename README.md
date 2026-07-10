@@ -152,7 +152,7 @@ Modify `invoice_parser.js` prompt to extract additional fields like:
 
 ## Support
 For issues or customization requests, contact:
-- Email: support@yourcompany.com
+- Email: kunalm00714@gmail.com
 - NetSuite Community: #ai-invoice-processor
 
 ## License
